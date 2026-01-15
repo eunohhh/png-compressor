@@ -1,0 +1,16 @@
+{
+  "name": "compress-png",
+  "version": "1.0.0",
+  "description": "PNG 이미지 압축 CLI 도구",
+  "type": "module",
+  "bin": {
+    "compress-png": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "pngquant-bin": "^7.0.0",
+    "glob": "^10.3.10"
+  }
+}
